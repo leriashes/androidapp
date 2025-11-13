@@ -1,3 +1,6 @@
 <resources>
     <string name="app_name">AndroidApp</string>
+    <string name="button_send">Прислать</string>
+    <string name="hint_message">Введите текст уведомления</string>
+    <string name="status_default">Разрешение пока не получено</string>
 </resources>

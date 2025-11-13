@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-
-    <style name="Theme.AndroidApp" parent="android:Theme.Material.Light.NoActionBar" />
+    <style name="Theme.AndroidApp" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">#D92386</item>
+        <item name="colorPrimaryVariant">#D98CC9</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorAccent">#E9A5C9</item>
+        <item name="colorControlActivated">#E9A5C9</item>
+    </style>
 </resources>
